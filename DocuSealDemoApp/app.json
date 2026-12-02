@@ -1,18 +1,26 @@
 {
   "expo": {
-    "name": "DocuSealDemoApp",
+    "name": "DocuSeal Demo",
     "slug": "docuseal-demo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.docuseal.docusealdemo",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSCameraUsageDescription": "The camera is used to take a photo for image fields of the document."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#E97A42",
+        "monochromeImage": "./assets/adaptive-icon.png"
       },
       "package": "com.docuseal.docusealdemo"
     },
