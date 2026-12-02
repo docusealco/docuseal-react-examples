@@ -1,19 +1,22 @@
+# Next.js Example
+
+DocuSeal Form Builder and Signing Form in a Next.js application with the App Router. The builder token is signed in a Server Component, so the API token never reaches the browser.
+
+- `src/app/page.tsx` - signs the JWT and renders `DocusealBuilder` and `DocusealForm`
+
 ## Getting Started
 
-Copy the *.env* file and add your credentials, which can be found in the console:
+Copy the `.env` file and add your credentials, which can be found at [https://console.docuseal.com/api](https://console.docuseal.com/api):
 
 ```bash
 cp .env .env.local
 ```
 
-Run the development server:
+Install dependencies and run the development server:
 
 ```bash
-npm run dev
-# or
+yarn install
 yarn dev
-# or
-pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
