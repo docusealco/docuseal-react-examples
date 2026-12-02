@@ -14,17 +14,17 @@ export default function SignForm(formProps) {
             <script type="importmap">
               {
                 "imports": {
-                "@docuseal/react": "https://unpkg.com/@docuseal/react@1.0.46/dist/index.esm.js",
-                "react": "https://cdn.skypack.dev/react@17.0.1",
-                "react-dom": "https://cdn.skypack.dev/react-dom"
+                "@docuseal/react": "https://unpkg.com/@docuseal/react@1.0.76/dist/index.esm.js",
+                "react": "https://esm.sh/react@19.3.1",
+                "react-dom/client": "https://esm.sh/react-dom@19.3.1/client"
                 }
               }
             </script>
             <script type="module">
               import React from 'react'
-              import * as ReactDOM from 'react-dom'
+              import { createRoot } from 'react-dom/client'
               import { DocusealForm } from '@docuseal/react'
-              ReactDOM.render(React.createElement(DocusealForm, ${JSON.stringify(formProps)}), document.getElementById('root'));
+              createRoot(document.getElementById('root')).render(React.createElement(DocusealForm, ${JSON.stringify(formProps)}));
             </script>
           </body>
         </html>

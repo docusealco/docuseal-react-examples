@@ -2,7 +2,7 @@
 
 Copy DocuSeal API token from [https://console.docuseal.com/embedding/builder](https://console.docuseal.com/embedding/builder) and add into the .env file:
 
-```bush
+```bash
 cat .env
 ```
 

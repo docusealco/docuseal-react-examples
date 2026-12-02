@@ -1,5 +1,4 @@
 const express = require('express');
-const bodyParser = require('body-parser');
 const path = require('path');
 const jwt = require('jsonwebtoken');
 const dotenv = require('dotenv');
@@ -7,7 +6,7 @@ const app = express();
 
 dotenv.config({ path: './.env' });
 
-app.use(bodyParser.json());
+app.use(express.json());
 
 app.post('/api/docuseal/builder_token', (req, res) => {
   const token = jwt.sign({

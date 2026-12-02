@@ -8,11 +8,11 @@ This repository provides practical examples of integrating DocuSeal React compon
 
 Demonstrates the implementation of DocuSeal React components with client-side rendering in an Express.js application.
 
-[Learn more](https://github.com/docusealco/docuseal-react-examples/tree/master/expess-app)
+[Learn more](https://github.com/docusealco/docuseal-react-examples/tree/master/express-app)
 
-## Next.js SSR Example
+## Express.js SSR Example
 
-Showcases the use of DocuSeal React components with server-side rendering in a Next.js application.
+Showcases the use of DocuSeal React components with server-side rendering in an Express.js application.
 
 [Learn more](https://github.com/docusealco/docuseal-react-examples/tree/master/express-ssr-app)
 

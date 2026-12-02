@@ -1,7 +1,7 @@
 {
   "name": "docusealdemoapp",
   "version": "1.0.0",
-  "main": "node_modules/expo/AppEntry.js",
+  "main": "index.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,17 +9,16 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "@docuseal/react": "^1.0.46",
-    "@react-native-community/netinfo": "^9.4.1",
-    "expo": "~49.0.11",
-    "expo-status-bar": "~1.6.0",
-    "react": "18.2.0",
-    "react-native": "0.72.4",
-    "react-native-web": "^0.19.9",
-    "react-native-webview": "^13.6.0"
-  },
-  "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@docuseal/react": "^1.0.76",
+    "@react-native-community/netinfo": "12.0.1",
+    "expo": "~58.1.1",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-web": "^0.21.4",
+    "react-native-webview": "14.0.1"
   },
   "private": true
 }

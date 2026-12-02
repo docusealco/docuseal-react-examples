@@ -2,7 +2,7 @@
 
 Copy the *.env* file and add your credentials, which can be found in the console:
 
-```bush
+```bash
 cp .env .env.local
 ```
 
