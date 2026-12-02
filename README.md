@@ -1,5 +1,7 @@
 # DocuSeal React Examples
 
+**For complete DocuSeal API and Embedding demo apps, see the [Node.js](https://github.com/docusealco/docuseal-nodejs-demo) and [Next.js](https://github.com/docusealco/docuseal-nextjs-demo) demos.**
+
 This repository provides practical examples of integrating DocuSeal React components into various applications.
 
 ## Express.js Example
